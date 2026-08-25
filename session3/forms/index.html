@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Best News Ever!</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Best Pizza Ever!</h1>
+        <h3>Come and get some, homie.</h3>
+    </header>
+
+    <main>
+
+    <section id="contact-form">
+        <h2>Place Order</h2>
+
+        <form method="POST" action="place-order.php">
+
+            <h4>Delivery</h4>
+
+            <input name="deliveryMethod"
+                   type="radio"
+                   value="delivery" />
+            Delivery
+            <br />
+
+            <input name="deliveryMethod"
+                   type="radio"
+                   value="pickup" />
+            Pickup
+            <br />
+
+            <h4>Address</h4>
+
+            <input name="address1"
+                   placeholder="Address Line 1"
+                   class="lg-input" />
+            <br />
+
+            <input name="address2"
+                   placeholder="Address Line 2"
+                   class="lg-input" />
+            <br />
+
+            <input name="city"
+                   placeholder="City"
+                   class="sm-input" />
+
+            <input name="state"
+                   placeholder="State"
+                   class="sm-input" />
+            <br />
+
+            <input name="zip"
+                   placeholder="Zip Code"
+                   class="sm-input" />
+            <br />
+
+            <h4>Size</h4>
+            <select name="size">
+                <option value="12">12" - $13.99</option>
+                <option value="16">16" - $16.99</option>
+                <option value="18">18" - $19.99</option>
+                <option value="72">72" - $149.99</option>
+            </select>
+
+            <br />
+
+            <h4>Ingredients</h4>
+
+            <input name="ingredients"
+                   type="checkbox"
+                   value="pepperoni" />
+            Pepperoni
+            <br />
+
+            <input name="ingredients"
+                   type="checkbox"
+                   value="salami" />
+            Salami
+            <br />
+
+            <input name="ingredients"
+                   type="checkbox"
+                   value="bacon" />
+            Bacon
+            <br />
+
+            <input name="ingredients"
+                   type="checkbox"
+                   value="sausage" />
+            Italian Sausage
+            <br />
+
+            <input name="ingredients"
+                   type="checkbox"
+                   value="onions" />
+            Onions
+            <br />
+
+            <input name="ingredients"
+                   type="checkbox"
+                   value="peppers" />
+            Green Peppers
+            <br />
+
+            <br /><br />
+            <button type="submit">Place Order</button>
+
+        </form>
+    </section>
+
+    <footer align="center">
+        &copy; 2017
+        <br />
+        <a href="#">Terms of Service</a>
+    </footer>
+
+    </main>
+
+</body>
+
+</html>
